@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Kerawang System</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background: url('assets/images/hostel-bg.png') no-repeat center center fixed;
+            background-size: cover;
+        }
+
+        .header {
+            background-color: #5e0d6c;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            font-size: 28px;
+            border-radius: 0 0 200px 200px;
+            font-weight: bold;
+        }
+
+        .logo {
+            text-align: center;
+            padding: 15px 0;
+        }
+
+        .logo img {
+            height: 70px;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: auto;
+            position: relative;
+        }
+
+        .card {
+            position: relative;
+            background-color: #211D70;
+            padding: 40px 30px;
+            border-radius: 20px;
+            width: 320px;
+            text-align: center;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+            overflow: hidden;
+        }
+
+        .card .dec-1 {
+            position: absolute;
+            bottom: 70%;
+            width: 250px;
+            margin-left: -50%;
+        }
+
+        .card .dec-2 {
+            position: absolute;
+            top: 60%;
+            right: 0;
+            width: 150px;
+        }
+        
+        .card .dec-1,
+        .card .dec-2 {
+            pointer-events: none;
+        }
+
+        .card button {
+            background-color: white;
+            color: #211D70;
+            border: none;
+            padding: 14px 20px;
+            margin: 12px 0;
+            width: 100%;
+            border-radius: 25px;
+            font-size: 14px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .card button:hover {
+            background-color: #f0f0f0;
+        }
+
+        .footer {
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+            height: 80px;
+            background-color: #211D70;
+            border-radius: 50px 50px 0 0;
+        }
+
+        .footer .dec-1 {
+            opacity: 0.6;
+            filter: sepia(1) hue-rotate(25deg) saturate(5) brightness(1.2);
+            position: absolute;
+            width: 250px;
+            margin-left: 200px;
+            transform: translateX(-50%);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">Kerawang System</div>
+
+    <div class="logo">
+        <img src="assets/images/logo.png" alt="UiTM Logo">
+    </div>
+
+    <div class="container">
+        <div class="card">
+            <img src="assets/images/contact-dec-01.png" class="dec-1" alt="Decoration 1">
+            <img src="assets/images/contact-dec-02.png" class="dec-2" alt="Decoration 2">
+
+            <form action="login.jsp" method="get">
+                <button type="submit">Login</button>
+            </form>
+            <form action="registerStudent.jsp" method="get">
+                <button type="submit">Register As Student</button>
+            </form>
+            <form action="registerStaff.do" method="get">
+                <button type="submit">Register As Staff</button>
+            </form>
+        </div>
+    </div>
+
+    <div class="footer">
+        <img src="assets/images/contact-dec-01.png" class="dec-1" alt="Decoration 1">
+    </div>
+
+</body>
+</html>

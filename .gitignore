@@ -1,0 +1,10 @@
+/build/
+/dist/
+/nbproject/private/
+/web/uploads/
+.env
+.env.*
+*.class
+*.war
+*.rar
+*.zip
